@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "enggang-chart-ui",
+    "demo",
+]
+
+resolver = "2"
+
+[workspace.package]
+version = "0.4.0"
+edition = "2021"
